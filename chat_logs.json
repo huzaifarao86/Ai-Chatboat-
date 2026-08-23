@@ -1,0 +1,58 @@
+[
+    {
+        "session_id": "test",
+        "lead_info": null,
+        "start_time": "2026-08-23T17:12:16.867268",
+        "last_updated": "2026-08-23T17:56:19.956329",
+        "messages": [
+            {
+                "role": "user",
+                "content": "hello",
+                "id": "4580cae4073f49ea399cc2490e53e8ab_u"
+            },
+            {
+                "role": "assistant",
+                "content": "Hello, I'm Elsa – Your Insurance Assistant. I'm here to help you with any insurance-related questions or concerns. How can I assist you today?",
+                "id": "4580cae4073f49ea399cc2490e53e8ab"
+            }
+        ]
+    },
+    {
+        "session_id": "sess_1787486088867luebt3b6ua",
+        "lead_info": null,
+        "start_time": "2026-08-23T17:20:58.129492",
+        "last_updated": "2026-08-23T18:32:03.137353",
+        "messages": [
+            {
+                "role": "user",
+                "content": "How do I get started?",
+                "id": "320ef067bddecdc2832c3bf5cc3687fe_u"
+            },
+            {
+                "role": "assistant",
+                "content": "Welcome to InsureOne. I'm here to help you get started with your insurance needs.\n\nTo begin, can you please let me know what type of insurance you're interested in? We offer a range of personal and corporate insurance products, including:\n\n* Motor Insurance\n* Travel Insurance\n* Home Insurance\n* Medical Insurance\n* Jetski Insurance\n* Yacht Insurance\n* Visit Visa Insurance (Inbound)\n* Pet Insurance\n* Individual Medical Malpractice\n\nPlease let me know which one of these options interests you, or if you have something else in mind. I'll be happy to guide you through the process.\n\nAlternatively, if you'd like to get a quote for a specific product, you can click on the \"Get a Quote\" button on our homepage and choose the product type you're interested in.\n\nLet me know how I can assist you further.",
+                "id": "320ef067bddecdc2832c3bf5cc3687fe"
+            },
+            {
+                "role": "user",
+                "content": "How does the Get a Quote process work?",
+                "id": "c5a134f361eb01155bc975ad95068cd9_u"
+            },
+            {
+                "role": "assistant",
+                "content": "Our Get a Quote process is designed to be quick and easy. Here's how it works:\n\n1. **Click on the Get a Quote button**: You can find the Get a Quote button on our homepage. Click on it to start the process.\n2. **Choose Personal or Corporate insurance**: Select whether you're looking for Personal or Corporate insurance. This will take you to the relevant product options.\n3. **Select the product type**: Choose the type of insurance you're interested in from the list of available options (e.g., Motor, Medical, Home).\n4. **Answer a few questions**: You'll be asked a few questions about your insurance needs, such as:\n\t* What is your age?\n\t* What type of vehicle do you have (if applicable)?\n\t* What is your desired coverage level?\n5. **Get your quote**: Based on your answers, we'll provide you with a customized quote for your insurance needs.\n6. **Review and adjust**: Take a look at your quote and make any necessary adjustments to your answers.\n7. **Submit your quote**: Once you're happy with your quote, submit it to us, and we'll review it and get back to you with any further information.\n\nThat's it! Our Get a Quote process is designed to be fast, easy, and hassle-free.\n\nIf you have any questions or need help during the process, feel free to ask, and I'll be happy to assist you.",
+                "id": "c5a134f361eb01155bc975ad95068cd9"
+            },
+            {
+                "role": "user",
+                "content": "Can I save my quote and come back to it later?",
+                "id": "76981f32163f134361098eecfdae45a2_u"
+            },
+            {
+                "role": "assistant",
+                "content": "Yes, you can save your quote and come back to it later.\n\nWhen you submit your quote, you'll be given a unique Proposal Number and Mobile Number. You can use this information to retrieve your saved quote later.\n\nTo retrieve your saved quote, simply:\n\n1. Go to our website at insureone.ae\n2. Click on the \"Retrieve Quote\" button\n3. Enter your Proposal Number and Mobile Number\n4. Click \"Retrieve Quote\" to access your saved quote\n\nYou can also use our mobile app to retrieve your saved quote. Just download the app, log in with your credentials, and navigate to the \"Quotes\" section to find your saved quote.\n\nPlease note that saved quotes are only available for a limited time (usually 30 days). After that, the quote will expire, and you'll need to re-submit your information to get a new quote.\n\nIf you have any questions or need help retrieving your saved quote, feel free to ask, and I'll be happy to assist you.",
+                "id": "76981f32163f134361098eecfdae45a2"
+            }
+        ]
+    }
+]
