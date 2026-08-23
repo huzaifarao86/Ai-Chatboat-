@@ -12,8 +12,8 @@ from datetime import datetime
 from flask import Flask, render_template, request, jsonify, send_from_directory
 from openai import OpenAI
 
-app = Flask(__name__)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+app = Flask(__name__, template_folder=os.path.join(BASE_DIR, 'templates'), static_folder=os.path.join(BASE_DIR, 'static'))
 
 # ============================================================
 # FILE PATHS
@@ -28,18 +28,33 @@ KNOWLEDGE_PATH = os.path.join(BASE_DIR, "knowledge_base.txt")
 # ============================================================
 # UTILITY FUNCTIONS
 # ============================================================
+def init_files():
+    files = [LEADS_PATH, HANDOFFS_PATH, LOGS_PATH, RATINGS_PATH]
+    for f in files:
+        if not os.path.exists(f):
+            try:
+                with open(f, "w", encoding="utf-8") as file:
+                    json.dump([], file)
+            except Exception:
+                pass # Ignore read-only file system errors (e.g. on Vercel)
+
+init_files()
+
 def load_json(path, default=None):
     if not os.path.exists(path):
         return default if default is not None else {}
     try:
         with open(path, "r", encoding="utf-8") as f:
             return json.load(f)
-    except:
+    except Exception:
         return default if default is not None else {}
 
 def save_json(path, data):
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=4, ensure_ascii=False)
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=4, ensure_ascii=False)
+    except Exception:
+        pass
 
 def read_text(path):
     if not os.path.exists(path):
@@ -48,13 +63,15 @@ def read_text(path):
         return f.read()
 
 def write_text(path, text):
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(text)
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+    except Exception:
+        pass
 
 def get_llm_client(config):
     return OpenAI(base_url=config["base_url"], api_key=config["api_key"])
 
-# Initialize data files
 for path in [LEADS_PATH, HANDOFFS_PATH, LOGS_PATH]:
     if not os.path.exists(path):
         save_json(path, [])
